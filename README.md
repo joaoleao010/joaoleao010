@@ -100,3 +100,29 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 
 <br/>
 <br/>
+
+### 🚀 Projetos em desenvolvimento
+
+#### 🐂 Rebanhar
+Sistema de gestão pecuária que auxilia produtores rurais
+no gerenciamento de rebanhos, lotes, finanças, sanidade
+e desempenho animal.
+🔒 Código privado
+
+---
+
+#### 🛍️ CompreViz
+Plataforma de e-commerce regional desenvolvida para conectar
+comerciantes locais a consumidores, incentivando o comércio
+e a economia regional.
+🔒 Código privado
+
+---
+
+#### ☀️ Amanheço
+Aplicativo de produtividade e organização pessoal, com foco
+no gerenciamento de tarefas, hábitos, rotinas, metas,
+alimentação e atividades físicas.
+🔒 Código privado
+
+---
