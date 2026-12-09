@@ -101,12 +101,15 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 <br/>
 <br/>
 
+---
+
 ### 🚀 Projetos em desenvolvimento
 
 #### 🐂 Rebanhar
 Sistema de gestão pecuária que auxilia produtores rurais
 no gerenciamento de rebanhos, lotes, finanças, sanidade
 e desempenho animal.
+<br/>
 🔒 Código privado
 
 ---
@@ -115,6 +118,7 @@ e desempenho animal.
 Plataforma de e-commerce regional desenvolvida para conectar
 comerciantes locais a consumidores, incentivando o comércio
 e a economia regional.
+<br/>
 🔒 Código privado
 
 ---
@@ -123,6 +127,7 @@ e a economia regional.
 Aplicativo de produtividade e organização pessoal, com foco
 no gerenciamento de tarefas, hábitos, rotinas, metas,
 alimentação e atividades físicas.
+<br/>
 🔒 Código privado
 
 ---
