@@ -110,23 +110,8 @@ Sistema de gestão pecuária que auxilia produtores rurais
 no gerenciamento de rebanhos, lotes, finanças, sanidade
 e desempenho animal.
 <br/>
-🔒 Código privado
-
----
-
-#### 🛍️ CompreViz
-Plataforma de e-commerce regional desenvolvida para conectar
-comerciantes locais a consumidores, incentivando o comércio
-e a economia regional.
-<br/>
-🔒 Código privado
-
----
-
-#### ☀️ Amanheço
-Aplicativo de produtividade e organização pessoal, com foco
-no gerenciamento de tarefas, hábitos, rotinas, metas,
-alimentação e atividades físicas.
+**Tecnologias:** HTML, CSS, JavaScript, Node.js,
+Express.js, EJS e PostgreSQL.
 <br/>
 🔒 Código privado
 
