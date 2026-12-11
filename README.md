@@ -56,6 +56,8 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 
 **Ano:** 2026
 
+📄 [Conhecer o projeto](https://github.com/joaoleao010/connectfield-showcase)
+
 🔒 Código privado
 
 ---
