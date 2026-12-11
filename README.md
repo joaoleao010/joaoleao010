@@ -56,8 +56,11 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 
 **Ano:** 2026
 
-📄 [Conhecer o projeto](https://github.com/joaoleao010/connectfield-showcase)
 
-🔒 Código privado
+[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://connectfield-demo.onrender.com/demo)
+
+[Conhecer o projeto](https://github.com/joaoleao010/connectfield-showcase)
+
+🔒 Código-fonte privado
 
 ---
