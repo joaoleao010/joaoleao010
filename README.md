@@ -10,7 +10,7 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 
 ---
 
-### 💻 Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
@@ -30,9 +30,9 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 
 ---
 
-### 🚀 Projetos em desenvolvimento
+### Projetos em desenvolvimento
 
-#### 🐂 Rebanhar
+#### Rebanhar
 
 Sistema de gestão pecuária que auxilia produtores rurais no gerenciamento de rebanhos, lotes, finanças, sanidade e desempenho animal.
 
@@ -42,9 +42,9 @@ Sistema de gestão pecuária que auxilia produtores rurais no gerenciamento de r
 
 ---
 
-### ✅ Projetos concluídos
+### Projetos concluídos
 
-#### 🌱 ConnectField
+#### ConnectField
 
 Sistema web voltado ao comércio agropecuário, desenvolvido como projeto acadêmico durante o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI.
 
