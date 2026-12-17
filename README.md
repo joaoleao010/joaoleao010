@@ -63,8 +63,9 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 
 ---
 
+
 ### Contato
 
 Disponível para oportunidades profissionais, desenvolvimento de projetos e parcerias.
 
-[![E-mail](https://img.shields.io/badge/E--mail-joaoleao.dev%40gmail.com-0066FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaoleao.dev@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-joaoleao.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=joaoleao.dev@gmail.com)
