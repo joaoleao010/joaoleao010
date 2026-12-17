@@ -27,7 +27,6 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 <br/>
 <br/>
 
-
 ---
 
 ### Projetos em desenvolvimento
@@ -56,7 +55,6 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 
 **Ano:** 2026
 
-
 [![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://connectfield-demo.onrender.com/demo)
 
 [Conhecer o projeto](https://github.com/joaoleao010/connectfield-showcase)
@@ -64,3 +62,9 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 🔒 Código-fonte privado
 
 ---
+
+### Contato
+
+Disponível para oportunidades profissionais, desenvolvimento de projetos e parcerias.
+
+[![E-mail](https://img.shields.io/badge/E--mail-joaoleao.dev%40gmail.com-0066FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaoleao.dev@gmail.com)
