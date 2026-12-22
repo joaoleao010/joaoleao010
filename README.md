@@ -31,7 +31,7 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 
 ### Projetos em desenvolvimento
 
-#### Rebanhar
+#### Bovix
 
 Sistema de gestão pecuária que auxilia produtores rurais no gerenciamento de rebanhos, lotes, finanças, sanidade e desempenho animal.
 
