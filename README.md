@@ -42,7 +42,7 @@ Conheça meus projetos, experiências e tecnologias por meio do meu portfólio p
 
 ### Projetos
 
-#### Bovix
+#### <img src="assets/bovix.webp" width="20" height="20" alt="" /> Bovix
 
 Sistema de gestão pecuária desenvolvido para auxiliar produtores rurais no gerenciamento de suas atividades e na organização das informações da propriedade.
 
@@ -62,7 +62,7 @@ A plataforma reúne funcionalidades de gerenciamento de rebanhos, lotes, finanç
 
 ---
 
-#### ConnectField
+#### <img src="assets/connectfield.webp" width="20" height="20" alt="" /> ConnectField
 
 Sistema web voltado ao comércio agropecuário, desenvolvido como projeto acadêmico durante o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI.
 
@@ -82,7 +82,7 @@ A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de p
 
 ---
 
-#### Arcade 2.0
+#### <img src="assets/arcade-2-0.webp" width="20" height="20" alt="" /> Arcade 2.0
 
 Plataforma web de jogos desenvolvida para proporcionar experiências interativas e multiplayer diretamente pelo navegador.
 
