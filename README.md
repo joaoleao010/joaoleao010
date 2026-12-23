@@ -11,6 +11,14 @@ Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em sol
 
 ---
 
+### Portfólio profissional
+
+Conheça meus projetos, experiências e tecnologias por meio do meu portfólio profissional.
+
+[![Acessar portfólio](https://img.shields.io/badge/Acessar%20portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joaoleao.onrender.com/)
+
+---
+
 ### Linguagens e Tecnologias
 
 <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
