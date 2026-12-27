@@ -41,7 +41,7 @@ Conheça meus projetos, experiências e tecnologias por meio do meu portfólio p
 
 ### Projetos
 
-#### <img src="assets/bovix.webp" width="20" height="20" alt="" /> Bovix
+Bovix
 
 Sistema de gestão pecuária desenvolvido para auxiliar produtores rurais no gerenciamento de suas atividades e na organização das informações da propriedade.
 
@@ -61,7 +61,7 @@ A plataforma reúne funcionalidades de gerenciamento de rebanhos, lotes, finanç
 
 ---
 
-#### <img src="assets/connectfield.webp" width="20" height="20" alt="" /> ConnectField
+ConnectField
 
 Sistema web voltado ao comércio agropecuário, desenvolvido como projeto acadêmico durante o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI.
 
@@ -101,7 +101,7 @@ O projeto reúne uma biblioteca integrada de jogos de diferentes gêneros, explo
 
 ---
 
-#### <img src="assets/grato.webp" width="20" height="20" alt="" /> Grato.
+Grato.
 
 Diário digital minimalista desenvolvido para registrar agradecimentos diários e preservar memórias de forma simples, organizada e privada.
 
