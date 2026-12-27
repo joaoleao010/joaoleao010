@@ -1,4 +1,3 @@
-
 ### 👨‍💻 João Leão
 
 **Desenvolvedor Full-Stack em formação | Estudante de Técnico em ADS**
@@ -97,6 +96,26 @@ O projeto reúne uma biblioteca integrada de jogos de diferentes gêneros, explo
 [![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://arcade-2-0.onrender.com)
 
 [Conhecer o projeto](https://github.com/joaoleao010/arcade-2-0-showcase)
+
+🔒 Código-fonte privado
+
+---
+
+#### <img src="assets/grato.webp" width="20" height="20" alt="" /> Grato.
+
+Diário digital minimalista desenvolvido para registrar agradecimentos diários e preservar memórias de forma simples, organizada e privada.
+
+A aplicação reúne funcionalidades de registro por data, consulta ao histórico, edição de agradecimentos, backup e restauração, com armazenamento local e funcionamento offline.
+
+**Tecnologias:** HTML, CSS, JavaScript e PWA.
+
+**Categoria:** Projeto pessoal — Produtividade e bem-estar
+
+**Ano:** 2026
+
+[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://grato.onrender.com)
+
+[Conhecer o projeto](https://github.com/joaoleao010/grato-showcase)
 
 🔒 Código-fonte privado
 
