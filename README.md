@@ -1,3 +1,4 @@
+
 ### 👨‍💻 João Leão
 
 **Desenvolvedor Full-Stack em formação | Estudante de Técnico em ADS**
@@ -36,88 +37,6 @@ Conheça meus projetos, experiências e tecnologias por meio do meu portfólio p
 
 <br/>
 <br/>
-
----
-
-### Projetos
-
-### Bovix
-
-Sistema de gestão pecuária desenvolvido para auxiliar produtores rurais no gerenciamento de suas atividades e na organização das informações da propriedade.
-
-A plataforma reúne funcionalidades de gerenciamento de rebanhos, lotes, finanças, sanidade e acompanhamento do desempenho animal.
-
-**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express.js, EJS e PostgreSQL.
-
-**Categoria:** Projeto comercial
-
-**Ano:** 2026
-
-[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://bovix-demo.onrender.com)
-
-[Conhecer o projeto](https://github.com/joaoleao010/bovix-showcase)
-
-🔒 Código-fonte privado
-
----
-
-### ConnectField
-
-Sistema web voltado ao comércio agropecuário, desenvolvido como projeto acadêmico durante o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI.
-
-A plataforma reúne funcionalidades de comércio eletrônico, gerenciamento de produtos, controle de estoque, movimentações, gerenciamento de usuários e painel administrativo.
-
-**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express.js, EJS e PostgreSQL.
-
-**Categoria:** Projeto acadêmico — SENAI
-
-**Ano:** 2026
-
-[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://connectfield-demo.onrender.com/demo)
-
-[Conhecer o projeto](https://github.com/joaoleao010/connectfield-showcase)
-
-🔒 Código-fonte privado
-
----
-
-#### Arcade 2.0
-
-Plataforma web de jogos desenvolvida para proporcionar experiências interativas e multiplayer diretamente pelo navegador.
-
-O projeto reúne uma biblioteca integrada de jogos de diferentes gêneros, explorando renderização 3D, animações, física, gerenciamento de partidas e comunicação em tempo real.
-
-**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express.js, Three.js, WebGL, Socket.IO e WebSocket.
-
-**Categoria:** Projeto pessoal — Desenvolvimento de jogos
-
-**Ano:** 2026
-
-[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://arcade-2-0.onrender.com)
-
-[Conhecer o projeto](https://github.com/joaoleao010/arcade-2-0-showcase)
-
-🔒 Código-fonte privado
-
----
-
-### Grato.
-
-Diário digital minimalista desenvolvido para registrar agradecimentos diários e preservar memórias de forma simples, organizada e privada.
-
-A aplicação reúne funcionalidades de registro por data, consulta ao histórico, edição de agradecimentos, backup e restauração, com armazenamento local e funcionamento offline.
-
-**Tecnologias:** HTML, CSS, JavaScript e PWA.
-
-**Categoria:** Projeto pessoal — Produtividade e bem-estar
-
-**Ano:** 2026
-
-[![Testar plataforma](https://img.shields.io/badge/Testar%20plataforma-15803D?style=for-the-badge)](https://grato.onrender.com)
-
-[Conhecer o projeto](https://github.com/joaoleao010/grato-showcase)
-
-🔒 Código-fonte privado
 
 ---
 
