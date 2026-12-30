@@ -7,7 +7,9 @@ Meu nome é João Gabriel Leão e Silva. Atualmente, curso o Ensino Médio no SE
 
 Sou apaixonado por tecnologia e desenvolvimento de software, com foco na criação de soluções Full-Stack. Busco aprimorar continuamente meus conhecimentos por meio de projetos práticos, explorando diferentes tecnologias, arquiteturas e boas práticas de desenvolvimento.
 
-Utilizo ferramentas de inteligência artificial como apoio à programação, ao planejamento, à resolução de problemas e ao aprendizado, buscando compreender as soluções implementadas e evoluir continuamente minhas competências técnicas.
+Desenvolvo projetos de software utilizando uma metodologia de desenvolvimento assistido por inteligência artificial. Atuo na concepção das soluções, definição de requisitos, planejamento, direcionamento técnico e validação das funcionalidades, utilizando a IA como principal ferramenta de implementação.
+
+Paralelamente, busco ampliar meus conhecimentos em programação e engenharia de software, aprimorando minha capacidade de compreender, avaliar e evoluir as soluções desenvolvidas.
 
 Tenho perfil proativo, facilidade de aprendizado, dedicação e interesse em solucionar problemas por meio da tecnologia. Busco oportunidades profissionais para contribuir com projetos reais, adquirir experiência e evoluir na carreira.
 
@@ -23,7 +25,7 @@ Conheça meus projetos, experiências e tecnologias por meio do meu portfólio p
 
 ### Linguagens e Tecnologias
 
-Linguagens, frameworks e ferramentas presentes em meus projetos, desenvolvidos com apoio de inteligência artificial e aprendizado contínuo. Meu nível de experiência varia entre as tecnologias apresentadas.
+As tecnologias apresentadas fazem parte dos meus projetos. Minha experiência e meu conhecimento individual variam entre elas, estando em constante evolução por meio dos estudos e da prática.
 
 <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
