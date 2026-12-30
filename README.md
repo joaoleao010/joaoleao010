@@ -7,7 +7,7 @@ Meu nome é João Gabriel Leão e Silva. Atualmente, curso o Ensino Médio no SE
 
 Sou apaixonado por tecnologia e desenvolvimento de software, com foco na criação de soluções Full-Stack. Busco aprimorar continuamente meus conhecimentos por meio de projetos práticos, explorando diferentes tecnologias, arquiteturas e boas práticas de desenvolvimento.
 
-Desenvolvo projetos de software utilizando uma metodologia de desenvolvimento assistido por inteligência artificial. Atuo na concepção das soluções, definição de requisitos, planejamento, direcionamento técnico e validação das funcionalidades, utilizando a IA como principal ferramenta de implementação.
+Nos meus projetos, sou responsável pela idealização, pela definição das soluções, dos requisitos e das funcionalidades, pelo direcionamento e pela validação dos resultados. A inteligência artificial é a principal ferramenta de implementação do código e tem participação significativa no desenvolvimento. É dessa forma que transformo ideias em soluções funcionais.
 
 Paralelamente, busco ampliar meus conhecimentos em programação e engenharia de software, aprimorando minha capacidade de compreender, avaliar e evoluir as soluções desenvolvidas.
 
@@ -23,9 +23,9 @@ Conheça meus projetos, experiências e tecnologias por meio do meu portfólio p
 
 ---
 
-### Linguagens e Tecnologias
+### Tecnologias aplicadas nos projetos
 
-As tecnologias apresentadas fazem parte dos meus projetos. Minha experiência e meu conhecimento individual variam entre elas, estando em constante evolução por meio dos estudos e da prática.
+São as tecnologias presentes nas soluções que desenvolvi, e não representam necessariamente meu domínio individual sobre cada uma. Meu conhecimento está em constante evolução por meio dos estudos e da prática.
 
 <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
